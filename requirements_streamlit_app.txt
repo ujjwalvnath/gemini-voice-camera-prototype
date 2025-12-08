@@ -1,7 +1,0 @@
-streamlit
-streamlit-audiorec
-google-genai
-speechrecognition
-gTTS
-Pillow
-numpy
